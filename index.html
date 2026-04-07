@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YooShop Panel</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #f5f5f5;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #00bcd4;
+  color: white;
+  font-size: 16px;
+}
+
+h2 {
+  text-align: center;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+  <h2>YooShop Panel</h2>
+
+  <div class="card">
+    <h3>Deposit QRIS</h3>
+    <p>Minimal: Rp1.000</p>
+    <button onclick="alert('QRIS dipilih')">Pilih</button>
+  </div>
+
+  <div class="card">
+    <h3>Bank Transfer</h3>
+    <p>BNI / BRI / Mandiri</p>
+    <button onclick="alert('Bank dipilih')">Pilih</button>
+  </div>
+
+  <div class="card">
+    <h3>E-Wallet</h3>
+    <p>DANA / OVO / GOPAY</p>
+    <button onclick="alert('E-Wallet dipilih')">Pilih</button>
+  </div>
+
+</div>
+
+</body>
+</html>
